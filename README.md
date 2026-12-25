@@ -1,50 +1,27 @@
-<h2 align="left">Hi 👋! My name is ... and I'm a ..., from ....</h2>
-
-###
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=waveeyys&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=waveeyys&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
-
-###
-
-<img align="right" height="150" src="https://imgs.search.brave.com/28SRsuYgSwBiLEq88Ohg2qIMNRWuN4rfhzZn2aw4_JA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9hLnBp/bmF0YWZhcm0uY29t/LzE5MjB4MTA4MC9k/NzZmODJjMWUyL3Bl/bmd1aW4tcG9pbnRp/bmctYXQtc2hpcHBp/bmctbGFiZWwuanBn"  />
-
-###
-
 <div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="30" alt="cplusplus logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
+  <h2>Hi 👋 I'm <code>Wavey</code> — 25 y/o gamer, coder & streamer</h2>
+  <p>
+    Into <strong>computing</strong>, <strong>coding</strong>, <strong>gaming</strong>, and <strong>streaming</strong>. Come hang out at <strong>Wavey's Hideout</strong>!
+  </p>
+  <p>
+    <a href="https://www.twitch.tv/waveiy">
+      <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
+    </a>
+    <a href="https://kick.com/w4vey">
+      <img src="https://img.shields.io/badge/Kick-53FC18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick" />
+    </a>
+    <a href="https://discord.gg/qUm2SvMqRz">
+      <img src="https://img.shields.io/badge/Wavey's_Hideout-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Wavey's Hideout on Discord" />
+    </a>
+  </p>
 </div>
 
-###
+---
 
-<div align="left">
-  <a href="https://www.youtube.com/@Waveyss" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  </a>
-  <a href="https://www.twitch.tv/waveiy" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  </a>
-  <a href="https://discord.gg/SAHgrrsv5U" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  </a>
-</div>
+### 🛠️ Tech Stack
 
-###
-
-<br clear="both">
-
-<img src="https://raw.githubusercontent.com/waveeyys/waveeyys/output/snake.svg" alt="Snake animation" />
-
-###
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="34" alt="HTML5" title="HTML5" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="34" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="34" alt="React" title="React" />
+  <img src="
