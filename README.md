@@ -10,7 +10,7 @@
     <a href="https://kick.com/w4vey">
       <img src="https://img.shields.io/badge/Kick-53FC18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick" />
     </a>
-    <a href="[https://discord.gg/2ECWUXTAzX](http://discord.com/invite/2ECWUXTAzX)">
+    <a href="http://discord.com/invite/2ECWUXTAzX">
       <img src="https://img.shields.io/badge/Wavey's_Hideout-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Wavey's Hideout on Discord" />
     </a>
   </p>
