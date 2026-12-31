@@ -1,20 +1,35 @@
 <div align="center">
 
-```
-                                                   ██╗    ██╗ █████╗ ██╗   ██╗███████╗██╗   ██╗
-                                                   ██║    ██║██╔══██╗██║   ██║██╔════╝╚██╗ ██╔╝
-                                                   ██║ █╗ ██║███████║██║   ██║█████╗   ╚████╔╝ 
-                                                   ██║███╗██║██╔══██║╚██╗ ██╔╝██╔══╝    ╚██╔╝  
-                                                   ╚███╔███╔╝██║  ██║ ╚████╔╝ ███████╗   ██║   
-                                                    ╚══╝╚══╝ ╚═╝  ╚═╝  ╚═══╝  ╚══════╝   ╚═╝   
-                                            
+<table>
+  <tr>
+    <td align="center">
+      <pre>
+██╗    ██╗ █████╗ ██╗   ██╗███████╗██╗   ██╗
+██║    ██║██╔══██╗██║   ██║██╔════╝╚██╗ ██╔╝
+██║ █╗ ██║███████║██║   ██║█████╗   ╚████╔╝ 
+██║███╗██║██╔══██║╚██╗ ██╔╝██╔══╝    ╚██╔╝  
+╚███╔███╔╝██║  ██║ ╚████╔╝ ███████╗   ██║   
+ ╚══╝╚══╝ ╚═╝  ╚═╝  ╚═══╝  ╚══════╝   ╚═╝   
 
-                                                             Programming
-```
+              Programming
+      </pre>
+    </td>
+  </tr>
+</table>
 
-[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white&labelColor=black)](https://www.twitch.tv/waveiy)
-[![Kick](https://img.shields.io/badge/Kick-53FC18?style=flat-square&logo=kick&logoColor=black&labelColor=black)](https://kick.com/w4vey)
-[![Discord](https://img.shields.io/badge/Wavey's_Hideout-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=black)](https://discord.com/invite/2ECWUXTAzX)
+<p align="center">
+  <a href="https://www.twitch.tv/waveiy">
+    <img src="https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white&labelColor=black" alt="Twitch" />
+  </a>
+  <a href="https://kick.com/w4vey">
+    <img src="https://img.shields.io/badge/Kick-53FC18?style=flat-square&logo=kick&logoColor=black&labelColor=black" alt="Kick" />
+  </a>
+  <a href="https://discord.com/invite/2ECWUXTAzX">
+    <img src="https://img.shields.io/badge/Wavey's_Hideout-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=black" alt="Discord" />
+  </a>
+</p>
+
+</div>
 
 <!--
 
