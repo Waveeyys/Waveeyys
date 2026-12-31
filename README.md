@@ -29,15 +29,13 @@
   </a>
 </p>
 
-</div>
-
 <!--
 
 Get rid of these for now since GitHub profile info is readily accessible.
 
 ![GitHub Profile](https://img.shields.io/badge/%20-Profile-000000?style=flat-square&logo=github&logoColor=ffffff&labelColor=0d1117)
-![GitHub Followers](https://img.shields.io/github/followers/cazzwastaken?style=flat-square&color=000000&labelColor=0d1117&logoColor=ffffff)
-![GitHub Stars](https://img.shields.io/github/stars/cazzwastaken?style=flat-square&color=000000&labelColor=0d1117&logoColor=ffffff)
+![GitHub Followers](https://img.shields.io/github/followers/waveeyys?style=flat-square&color=000000&labelColor=0d1117&logoColor=ffffff)
+![GitHub Stars](https://img.shields.io/github/stars/waveeyys?style=flat-square&color=000000&labelColor=0d1117&logoColor=ffffff)
 -->
 
 </div>
@@ -50,16 +48,3 @@ Get rid of these for now since GitHub profile info is readily accessible.
 Thanks for stopping by!
 
 Connection to github.com closed...
-```
-
-<!--
-
----
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=waveeyys&theme=dark&hide_border=true&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41)
-
-</div>
-
--->
