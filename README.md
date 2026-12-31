@@ -1,27 +1,50 @@
-<div align="left">
-  <h2>Hi 👋 I'm <code>Wavey</code> — 25 y/o gamer, coder & streamer</h2>
-  <p>
-    Into <strong>computing</strong>, <strong>coding</strong>, <strong>gaming</strong>, and <strong>streaming</strong>. Come hang out at <strong>Wavey's Hideout</strong>!
-  </p>
-  <p>
-    <a href="https://www.twitch.tv/waveiy">
-      <img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" />
-    </a>
-    <a href="https://kick.com/w4vey">
-      <img src="https://img.shields.io/badge/Kick-53FC18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick" />
-    </a>
-    <a href="http://discord.com/invite/2ECWUXTAzX">
-      <img src="https://img.shields.io/badge/Wavey's_Hideout-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Wavey's Hideout on Discord" />
-    </a>
-  </p>
+<div align="center">
+
+```
+██╗    ██╗ █████╗ ██╗   ██╗███████╗██╗   ██╗
+██║    ██║██╔══██╗██║   ██║██╔════╝╚██╗ ██╔╝
+██║ █╗ ██║███████║██║   ██║█████╗   ╚████╔╝ 
+██║███╗██║██╔══██║╚██╗ ██╔╝██╔══╝    ╚██╔╝  
+╚███╔███╔╝██║  ██║ ╚████╔╝ ███████╗   ██║   
+ ╚══╝╚══╝ ╚═╝  ╚═╝  ╚═══╝  ╚══════╝   ╚═╝   
+                                            
+
+  Programming
+```
+
+[![Twitch](https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white&labelColor=black)](https://www.twitch.tv/waveiy)
+[![Kick](https://img.shields.io/badge/Kick-53FC18?style=flat-square&logo=kick&logoColor=black&labelColor=black)](https://kick.com/w4vey)
+[![Discord](https://img.shields.io/badge/Wavey's_Hideout-5865F2?style=flat-square&logo=discord&logoColor=white&labelColor=black)](https://discord.com/invite/2ECWUXTAzX)
+
+<!--
+
+Get rid of these for now since GitHub profile info is readily accessible.
+
+![GitHub Profile](https://img.shields.io/badge/%20-Profile-000000?style=flat-square&logo=github&logoColor=ffffff&labelColor=0d1117)
+![GitHub Followers](https://img.shields.io/github/followers/cazzwastaken?style=flat-square&color=000000&labelColor=0d1117&logoColor=ffffff)
+![GitHub Stars](https://img.shields.io/github/stars/cazzwastaken?style=flat-square&color=000000&labelColor=0d1117&logoColor=ffffff)
+-->
+
 </div>
 
 ---
 
-### 🛠️ Tech Stack
+### `$ github exit`
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="34" alt="HTML5" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="34" alt="CSS3" title="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="34" alt="React" title="React" />
-  <img src="
+```log
+Thanks for stopping by!
+
+Connection to github.com closed...
+```
+
+<!--
+
+---
+
+<div align="center">
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=waveeyys&theme=dark&hide_border=true&stroke=00ff41&ring=00ff41&fire=00ff41&currStreakLabel=00ff41)
+
+</div>
+
+-->
